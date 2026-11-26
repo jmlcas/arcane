@@ -1,7 +1,7 @@
 services:
 
   arcane:
-    image: ghcr.io/getarcaneapp/manager:latest
+    image: getarcaneapp/manager:latest
     container_name: arcane
     restart: unless-stopped
     ports:
