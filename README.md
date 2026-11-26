@@ -10,7 +10,9 @@ Password:
 
 $ cd arcane-data
 
-$ cat initial-admin-password y copia la línea (es el password)
+$ cat initial-admin-password
+
+y copia la línea (es el password)
 
 ------------------
 Ver vídeo:
