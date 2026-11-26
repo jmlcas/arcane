@@ -6,7 +6,9 @@ Ver aplicación en "http://localhost:3552"
 
 Usuario: arcane
 
-Password: arcane-admin
+Password: 
+$ cd arcane-data
+$ cat initial-admin-password y copia la línea (es el password)
 
 ------------------
 Ver vídeo:
